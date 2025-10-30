@@ -1,0 +1,56 @@
+# Node
+node_modules/
+/dist
+/.pnp
+.pnp.js
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Editor directories and files
+.vscode/
+.idea/
+.DS_Store
+
+# Env files
+.env
+.env.local
+.env.*.local
+
+# Build
+build/
+coverage/
+
+# Misc
+*.tgz
+
+# Vite
+dist/
+
+# macOS
+.TemporaryItems
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Yarn
+.yarn/*
+.yarnrc.yml
+
+# Lockfiles (keep one - but this repo uses package-lock.json)
+# package-lock.json
+
